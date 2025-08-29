@@ -1,9 +1,9 @@
 # Casos de Uso - Sistema de Votação
 # Diagrama dos Casos de Usos
-<img width="641" height="515" alt="image" src="https://github.com/user-attachments/assets/d87f30a0-43ee-4208-97d4-6c18230aa333" />
+<img width="763" height="625" alt="image" src="https://github.com/user-attachments/assets/db78ac44-9c7b-4304-b440-a2de8121cea2" />
 
 ## UC-01 Verificar eleitor
-<img width="570" height="497" alt="image" src="https://github.com/user-attachments/assets/5fdc4e8d-72e7-4de2-a63d-820d19b68def" />
+<img width="818" height="709" alt="image" src="https://github.com/user-attachments/assets/f188e75f-ab40-4eba-aef0-e4b5038bb31b" />
 
 ## UC-02 Autenticar Eleitor
 <img width="798" height="599" alt="image" src="https://github.com/user-attachments/assets/ae60b093-31c8-4139-8071-31f0aa8127f3" />
@@ -13,10 +13,10 @@
 <img width="692" height="505" alt="image" src="https://github.com/user-attachments/assets/0aefbf58-446c-4ab2-8966-e61fbfa23bf5" />
 
 ## UC-04 Gerenciar Eleição
-<img width="696" height="777" alt="image" src="https://github.com/user-attachments/assets/05db6a6d-bab3-48a5-b9a5-19545f8843a5" />
+<img width="700" height="782" alt="image" src="https://github.com/user-attachments/assets/fab49d36-8bde-40a1-ab3e-73f9f4efdd58" />
 
 ## UC-05 Gerenciar Candidatos
-<img width="715" height="707" alt="image" src="https://github.com/user-attachments/assets/2c26cab6-b10f-49e1-8dc8-b19754b89ec2" />
+<img width="770" height="768" alt="image" src="https://github.com/user-attachments/assets/6647443b-76b8-46ef-b925-1f7cc96c2939" />
 
 ## UC-06 Totalizar Votos
 <img width="985" height="705" alt="image" src="https://github.com/user-attachments/assets/6dbd7b53-1001-47da-8a2b-4d9c1ffe2e30" />
