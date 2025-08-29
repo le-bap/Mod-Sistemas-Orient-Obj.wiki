@@ -1,9 +1,16 @@
 # Casos de Uso - Sistema de Votação
+# Diagrama dos Casos de Usos
+<img width="641" height="515" alt="image" src="https://github.com/user-attachments/assets/d87f30a0-43ee-4208-97d4-6c18230aa333" />
+
 ## UC-01 Verificar eleitor
-<img width="1002" height="703" alt="image" src="https://github.com/user-attachments/assets/89841616-1935-4112-a32d-568fc9b031bf" />
+<img width="570" height="497" alt="image" src="https://github.com/user-attachments/assets/5fdc4e8d-72e7-4de2-a63d-820d19b68def" />
 
 ## UC-02 Autenticar Eleitor
 <img width="798" height="599" alt="image" src="https://github.com/user-attachments/assets/ae60b093-31c8-4139-8071-31f0aa8127f3" />
+
+## UC - 03 Votar
+<img width="695" height="403" alt="image" src="https://github.com/user-attachments/assets/46897a01-c2aa-4346-a497-34476a984ef0" />
+<img width="692" height="505" alt="image" src="https://github.com/user-attachments/assets/0aefbf58-446c-4ab2-8966-e61fbfa23bf5" />
 
 ## UC-04 Gerenciar Eleição
 <img width="655" height="708" alt="image" src="https://github.com/user-attachments/assets/00ba0309-7327-482e-b435-8dd590c155b8" />
