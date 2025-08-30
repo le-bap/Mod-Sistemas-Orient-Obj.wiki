@@ -19,8 +19,7 @@
 <img width="770" height="768" alt="image" src="https://github.com/user-attachments/assets/6647443b-76b8-46ef-b925-1f7cc96c2939" />
 
 ## UC-06 Totalizar Votos
-<img width="985" height="705" alt="image" src="https://github.com/user-attachments/assets/6dbd7b53-1001-47da-8a2b-4d9c1ffe2e30" />
+<img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/0480a63e-6426-4677-8858-d409813e0c7a" />
 
 ## UC-07 Transmitir dados
-<img width="1002" height="703" alt="image" src="https://github.com/user-attachments/assets/b25accd8-2c50-4932-b31d-2fabfd75b3d1" />
-
+<img width="1000" height="701" alt="image" src="https://github.com/user-attachments/assets/d9009d44-585f-4e55-b7b9-95c34fc332a5" />
