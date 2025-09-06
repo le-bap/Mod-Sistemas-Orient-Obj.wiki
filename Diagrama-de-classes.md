@@ -1,5 +1,4 @@
-<img width="458" height="461" alt="image" src="https://github.com/user-attachments/assets/24a14782-3de1-4f75-a36f-3a77c558c3c1" />
-
+<img alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/24a14782-3de1-4f75-a36f-3a77c558c3c1" width="900" />
 
 
 
