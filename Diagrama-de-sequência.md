@@ -2,4 +2,6 @@
 
 <img width="772" height="463" alt="image" src="https://github.com/user-attachments/assets/6873cc66-3455-4e15-b3e8-0f8aad3d0d57" />
 
+<h2>UC06 - Totalizar</h2>
+
 <img width="423" height="480" alt="image" src="https://github.com/user-attachments/assets/d7102c80-3958-4a48-91cb-5fd45fa1a14d" />
