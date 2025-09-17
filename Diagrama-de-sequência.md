@@ -3,7 +3,7 @@
 
 <h2>UC02 - Autenticar eleitor</h2>
 <img width="684" height="566" alt="image" src="https://github.com/user-attachments/assets/4e3502d1-8c84-4742-931b-362109d45918" />
-<img width="680" height="466" alt="image" src="https://github.com/user-attachments/assets/53328dae-60ee-4350-b1b9-060eb2052ed0" />
+<img width="675" height="464" alt="image" src="https://github.com/user-attachments/assets/7dd81327-6230-46ea-950f-89280905ebda" />
 
 
 <h2>UC03 - Votar</h2>
