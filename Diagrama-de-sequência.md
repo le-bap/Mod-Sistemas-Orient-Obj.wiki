@@ -1,5 +1,10 @@
 <h2>UC01 - Verificar eleitor</h2>
-<img width="775" height="732" alt="image" src="https://github.com/user-attachments/assets/cc08c874-7060-4821-ae74-b16451a5f689" />
+<img width="753" height="730" alt="image" src="https://github.com/user-attachments/assets/19dd59ad-492a-4005-9c8a-f3b275f9077d" />
+
+<h2>UC02 - Autenticar eleitor</h2>
+<img width="684" height="566" alt="image" src="https://github.com/user-attachments/assets/4e3502d1-8c84-4742-931b-362109d45918" />
+<img width="680" height="466" alt="image" src="https://github.com/user-attachments/assets/53328dae-60ee-4350-b1b9-060eb2052ed0" />
+
 
 <h2>UC03 - Votar</h2>
 
