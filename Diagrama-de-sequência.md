@@ -2,8 +2,9 @@
 <img width="753" height="730" alt="image" src="https://github.com/user-attachments/assets/19dd59ad-492a-4005-9c8a-f3b275f9077d" />
 
 <h2>UC02 - Autenticar eleitor</h2>
-<img width="684" height="566" alt="image" src="https://github.com/user-attachments/assets/4e3502d1-8c84-4742-931b-362109d45918" />
-<img width="675" height="464" alt="image" src="https://github.com/user-attachments/assets/7dd81327-6230-46ea-950f-89280905ebda" />
+<img width="668" height="518" alt="image" src="https://github.com/user-attachments/assets/6513aa8d-25a6-46fc-bf70-03bef9c68b08" />
+<img width="674" height="503" alt="image" src="https://github.com/user-attachments/assets/7e6ce1d4-a900-4142-b53a-e6db79506d90" />
+
 
 
 <h2>UC03 - Votar</h2>
