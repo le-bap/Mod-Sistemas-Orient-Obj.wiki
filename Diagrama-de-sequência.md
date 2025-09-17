@@ -12,8 +12,9 @@
 
 <h2>UC04 - Gerenciar eleição</h2>
 
-<img width="1043" height="758" alt="image" src="https://github.com/user-attachments/assets/d778c3db-3862-4362-a1bf-f18211fd1c54" />
-<img width="1043" height="283" alt="image" src="https://github.com/user-attachments/assets/584b57b8-0c68-4b32-8366-0cb9e2560b19" />
+<img width="947" height="783" alt="image" src="https://github.com/user-attachments/assets/2c9d1573-41a9-4732-881e-a28986aea371" />
+<img width="937" height="761" alt="image" src="https://github.com/user-attachments/assets/3b7f9d16-60ab-48a4-96e6-3fc7f119f502" />
+<img width="935" height="676" alt="image" src="https://github.com/user-attachments/assets/1e694f04-5561-4b97-95c9-9556232e24e5" />
 
 <h2>UC06 - Totalizar</h2>
 
