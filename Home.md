@@ -26,7 +26,7 @@
 <img width="700" height="782" alt="image" src="https://github.com/user-attachments/assets/fab49d36-8bde-40a1-ab3e-73f9f4efdd58" />
 
 ## UC-05 Gerenciar Candidatos
-<img width="770" height="768" alt="image" src="https://github.com/user-attachments/assets/6647443b-76b8-46ef-b925-1f7cc96c2939" />
+<img width="862" height="854" alt="image" src="https://github.com/user-attachments/assets/a52634f9-d831-48ea-9263-412f770426dc" />
 
 ## UC-06 Totalizar Votos
 <img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/0480a63e-6426-4677-8858-d409813e0c7a" />
