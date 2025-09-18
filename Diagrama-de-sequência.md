@@ -7,11 +7,14 @@
 
 
 <h2>UC03 - Votar</h2>
-<img width="977" height="638" alt="image" src="https://github.com/user-attachments/assets/addc8b61-be20-4af9-ae4b-cadf45c58920" />
-<img width="915" height="472" alt="image" src="https://github.com/user-attachments/assets/66044f74-63a3-4215-a800-33e6926a79b1" />
-<img width="944" height="513" alt="image" src="https://github.com/user-attachments/assets/6aec18ff-7a97-49bb-86ca-aac1fb2a5a5d" />
-<img width="931" height="351" alt="image" src="https://github.com/user-attachments/assets/c2fe949f-a73b-4183-8a65-349afd4472b0" />
-<img width="753" height="654" alt="image" src="https://github.com/user-attachments/assets/e98a5da5-b663-4999-b62a-ce833b6a50bc" />
+<img width="1104" height="415" alt="image" src="https://github.com/user-attachments/assets/eaeee64f-24b1-4a1e-9c4a-294f3026f10c" />
+<img width="1080" height="447" alt="image" src="https://github.com/user-attachments/assets/9f89c103-5110-4157-a314-21f898123fa0" />
+<img width="1017" height="551" alt="image" src="https://github.com/user-attachments/assets/a3bd4eea-c50a-4271-9b8e-9acb8e9de01d" />
+<img width="1051" height="575" alt="image" src="https://github.com/user-attachments/assets/e9ef8797-4e85-47b5-8e76-4bfee56bc054" />
+<img width="1050" height="404" alt="image" src="https://github.com/user-attachments/assets/752c2fc3-307f-4978-b599-066bd030f811" />
+<img width="1052" height="442" alt="image" src="https://github.com/user-attachments/assets/7dfbb468-90d5-4be7-bc65-99df54bc9436" />
+<img width="1034" height="468" alt="image" src="https://github.com/user-attachments/assets/0c405228-1281-4be8-ab8b-b71be3992d62" />
+
 
 
 
