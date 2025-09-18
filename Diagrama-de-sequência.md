@@ -7,8 +7,13 @@
 
 
 <h2>UC03 - Votar</h2>
+<img width="977" height="638" alt="image" src="https://github.com/user-attachments/assets/addc8b61-be20-4af9-ae4b-cadf45c58920" />
+<img width="915" height="472" alt="image" src="https://github.com/user-attachments/assets/66044f74-63a3-4215-a800-33e6926a79b1" />
+<img width="944" height="513" alt="image" src="https://github.com/user-attachments/assets/6aec18ff-7a97-49bb-86ca-aac1fb2a5a5d" />
+<img width="931" height="351" alt="image" src="https://github.com/user-attachments/assets/c2fe949f-a73b-4183-8a65-349afd4472b0" />
+<img width="753" height="654" alt="image" src="https://github.com/user-attachments/assets/e98a5da5-b663-4999-b62a-ce833b6a50bc" />
 
-<img width="772" height="463" alt="image" src="https://github.com/user-attachments/assets/6873cc66-3455-4e15-b3e8-0f8aad3d0d57" />
+
 
 
 <h2>UC04 - Gerenciar eleição</h2>
