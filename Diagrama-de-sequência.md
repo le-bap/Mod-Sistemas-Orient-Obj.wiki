@@ -11,11 +11,11 @@
 
 <img width="772" height="463" alt="image" src="https://github.com/user-attachments/assets/6873cc66-3455-4e15-b3e8-0f8aad3d0d57" />
 
-<h2>UC04 - Gerenciar eleição</h2>
 
-<img width="947" height="783" alt="image" src="https://github.com/user-attachments/assets/2c9d1573-41a9-4732-881e-a28986aea371" />
-<img width="937" height="761" alt="image" src="https://github.com/user-attachments/assets/3b7f9d16-60ab-48a4-96e6-3fc7f119f502" />
-<img width="935" height="676" alt="image" src="https://github.com/user-attachments/assets/1e694f04-5561-4b97-95c9-9556232e24e5" />
+<h2>UC04 - Gerenciar eleição</h2>
+<img width="851" height="652" alt="image" src="https://github.com/user-attachments/assets/32d2ee8b-66ae-47c1-9b71-5ed1720b48fe" />
+<img width="846" height="684" alt="image" src="https://github.com/user-attachments/assets/d2220676-6fb0-461d-b2dd-21567a15cb47" />
+<img width="831" height="587" alt="image" src="https://github.com/user-attachments/assets/c0a071b9-8957-4ac8-9d94-86ff1b875710" />
 
 <h2>UC06 - Totalizar</h2>
 
