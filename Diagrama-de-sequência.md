@@ -26,6 +26,13 @@
 
 <h2>UC05 - Gerenciar candidatos</h2>
 
+<img width="975" height="714" alt="image" src="https://github.com/user-attachments/assets/184f72db-8d4d-4ea3-bf77-6b59cda43e02" />
+<img width="979" height="418" alt="image" src="https://github.com/user-attachments/assets/2aa50244-3734-492c-a4bd-6abc27f9b43b" />
+<img width="971" height="615" alt="image" src="https://github.com/user-attachments/assets/93a84f3b-e3b4-43b4-a6c2-f7acab98de7c" />
+<img width="971" height="648" alt="image" src="https://github.com/user-attachments/assets/403f9044-cc64-412d-8de7-11a8c1c3971e" />
+<img width="971" height="648" alt="image" src="https://github.com/user-attachments/assets/54d2cf5e-17bd-4e41-b7b1-9bcdb0e8689c" />
+
+
 <h2>UC-06 Totalizar Votos</h2>
 <img width="753" height="1473" alt="UC-06 Totalizar Votos drawio" src="https://github.com/user-attachments/assets/cee8847a-97eb-4e42-b03c-5c667b0f0f38" />
 
