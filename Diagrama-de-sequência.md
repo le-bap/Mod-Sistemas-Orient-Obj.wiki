@@ -19,9 +19,9 @@
 <h2>UC05 - Gerenciar candidatos</h2>
 
 <h2>UC-06 Totalizar Votos</h2>
-<img width="753" height="1473" alt="UC-06 Totalizar Votos drawio" src="https://github.com/user-attachments/assets/66a34b3c-fe17-4941-8ef6-1ceec90438d1" />
+<img width="753" height="1473" alt="UC-06 Totalizar Votos drawio" src="https://github.com/user-attachments/assets/cee8847a-97eb-4e42-b03c-5c667b0f0f38" />
 
 
 <h2>UC-07 Transmitir dados</h2>
-<img width="544" height="823" alt="UC-07 — Transmitir Dados-Página-1 drawio" src="https://github.com/user-attachments/assets/1b2a8099-b1ad-462f-b6eb-b956d7dec00e" />
+<img width="544" height="823" alt="UC-07 Transmitir Dados drawio" src="https://github.com/user-attachments/assets/d4bcbf9a-ed79-479e-9b5d-2a50530cc184" />
 
