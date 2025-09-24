@@ -3,3 +3,7 @@
 <h2>UEv</h2>
 
 <img width="1889" height="439" alt="image" src="https://github.com/user-attachments/assets/27d82428-223f-4cbb-99c3-aae73ea9d053" />
+
+<h2>Votar</h2>
+
+<img width="676" height="171" alt="image" src="https://github.com/user-attachments/assets/48f04a30-d86d-4fa9-b731-6717ab82952e" />
