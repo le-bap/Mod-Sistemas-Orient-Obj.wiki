@@ -7,3 +7,6 @@
 <h2>Votar</h2>
 
 <img width="676" height="171" alt="image" src="https://github.com/user-attachments/assets/48f04a30-d86d-4fa9-b731-6717ab82952e" />
+
+<h2>Eleição</h2>
+<img width="529" height="761" alt="Eleição drawio" src="https://github.com/user-attachments/assets/06ce048c-7fca-4fb9-be54-eb238fc7b211" />
