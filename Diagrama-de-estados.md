@@ -10,3 +10,6 @@
 
 <h2>Eleição</h2>
 <img width="529" height="761" alt="Eleição drawio" src="https://github.com/user-attachments/assets/06ce048c-7fca-4fb9-be54-eb238fc7b211" />
+
+<h2>Eleitor</h2>
+<img width="715" height="303" alt="image" src="https://github.com/user-attachments/assets/ab370bf3-0518-4440-a511-508ffe78d5fa" />
