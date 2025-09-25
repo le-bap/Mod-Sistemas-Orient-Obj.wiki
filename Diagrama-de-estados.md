@@ -19,5 +19,6 @@
 <img width="772" height="338" alt="Diagrama sem nome drawio (1)" src="https://github.com/user-attachments/assets/af4907ba-b04f-45ae-89ae-8c3fa15b306b" />
 
 <h2>Candidato</h2>
-<img width="752" height="141" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/ee17b5d1-4abe-40f3-98da-3bd2f857407d" />
+<img width="622" height="301" alt="Diagrama sem nome drawio (2)" src="https://github.com/user-attachments/assets/6cef6108-e76b-4559-9252-eb43f94d8349" />
+
 
