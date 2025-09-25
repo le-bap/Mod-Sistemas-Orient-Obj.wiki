@@ -16,7 +16,7 @@
 <img width="1075" height="469" alt="image" src="https://github.com/user-attachments/assets/25768775-d935-4fc6-a205-a48e6137b68f" />
 
 <h2>Eleição</h2>
-<img width="529" height="761" alt="Eleição drawio" src="https://github.com/user-attachments/assets/06ce048c-7fca-4fb9-be54-eb238fc7b211" />
+<img width="772" height="338" alt="Diagrama sem nome drawio (1)" src="https://github.com/user-attachments/assets/af4907ba-b04f-45ae-89ae-8c3fa15b306b" />
 
 <h2>Candidato</h2>
 <img width="752" height="141" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/ee17b5d1-4abe-40f3-98da-3bd2f857407d" />
