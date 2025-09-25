@@ -13,3 +13,5 @@
 
 <h2>Eleitor</h2>
 <img width="715" height="303" alt="image" src="https://github.com/user-attachments/assets/ab370bf3-0518-4440-a511-508ffe78d5fa" />
+<h2>Candidato</h2>
+<img width="791" height="441" alt="Candidato drawio" src="https://github.com/user-attachments/assets/0cec8c36-01ed-417e-bff2-1072dd6c1b94" />
