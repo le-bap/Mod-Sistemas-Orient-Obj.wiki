@@ -19,4 +19,5 @@
 <img width="529" height="761" alt="Eleição drawio" src="https://github.com/user-attachments/assets/06ce048c-7fca-4fb9-be54-eb238fc7b211" />
 
 <h2>Candidato</h2>
-<img width="819" height="316" alt="candidato drawio (1)" src="https://github.com/user-attachments/assets/3bcb4121-7770-41e2-810c-f6279f630cea" />
+<img width="752" height="141" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/ee17b5d1-4abe-40f3-98da-3bd2f857407d" />
+
